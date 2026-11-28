@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171214">
+<meta name="description" content="Книжный архив HereticDiary — проекты, посвящённые книгам и книжным циклам Warhammer 40,000.">
+<title>Книжный архив — HereticDiary</title>
+<style>
+:root{--bg:#171214;--panel:#241b1d;--gold:#c9a66b;--light:#ead5ad;--ink:#f0e6d6;--muted:#b8a99a;--line:rgba(201,166,107,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 50% -15%,#8f30373b,transparent 55%),linear-gradient(#1d1618,var(--bg) 55%,#120f10);font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+.top{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:rgba(16,13,14,.92);backdrop-filter:blur(12px)}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:17px Georgia,serif;letter-spacing:.18em;color:var(--light)}.links{display:flex;gap:24px;color:var(--muted);font-size:13px}
+.hero{padding:72px 20px 62px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#120d0ff2,#180f11c9,#120d0ff2),radial-gradient(ellipse at 50% 30%,#8f303759,transparent 60%)}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.25em;font-size:10px}.sigil{width:54px;height:54px;border:1px solid var(--gold);transform:rotate(45deg);display:grid;place-items:center;margin:0 auto 25px;color:var(--light)}.sigil span{transform:rotate(-45deg);font:24px Georgia,serif}h1{font:500 clamp(34px,6vw,58px)/1.1 Georgia,serif;letter-spacing:.12em;color:var(--light);margin:12px 0 15px}.intro{max-width:700px;margin:auto;color:#d0c2b4}
+section{padding:55px 0}.head{text-align:center;margin-bottom:28px}h2{font:500 clamp(25px,4vw,34px)/1.2 Georgia,serif;color:var(--light);margin:0}.ornament{width:110px;height:1px;margin:18px auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{display:block;padding:25px;border:1px solid var(--line);background:linear-gradient(135deg,#8f30372b,transparent 58%),linear-gradient(#2a2021,var(--panel));transition:.2s;min-height:230px}.card:hover{border-color:#c9a66b99;transform:translateY(-3px)}.num{font:13px Georgia,serif;color:var(--gold);letter-spacing:.16em}.card h3{font:500 24px/1.2 Georgia,serif;color:var(--light);margin:18px 0 8px}.card p{color:var(--muted);font-size:14px;margin:12px 0 18px}.tag{display:inline-block;border:1px solid #c9a66b6b;padding:3px 9px;color:#d8bd8e;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.more{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.empty{padding:30px;text-align:center;border:1px dashed var(--line);color:var(--muted)}footer{padding:27px 0;border-top:1px solid var(--line);color:#887d73;font-size:11px;text-align:center;letter-spacing:.08em}
+@media(max-width:680px){.nav{align-items:flex-start;flex-direction:column;padding:12px 0;gap:7px}.links{gap:15px}.catalog{grid-template-columns:1fr}.hero{padding:58px 18px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap nav"><a class="brand" href="/">HERETIC DIARY</a><nav class="links"><a href="/">Главная</a><a href="#catalog">Книжный архив</a></nav></div></div>
+<header class="hero"><div class="sigil"><span>H</span></div><div class="eyebrow">Библиотека еретички</div><h1>КНИЖНЫЙ АРХИВ</h1><p class="intro">Книжные циклы, персонажи, заметки и дополнительные материалы. Выбирайте дело, которое хотите изучить.</p></header>
+<main>
+<section id="catalog"><div class="wrap"><div class="head"><div class="eyebrow">Каталог проектов</div><h2>Книжные досье</h2><div class="ornament"></div></div>
+<div class="catalog">
+<a class="card" href="/vaults-of-terra/">
+<span class="num">ДОСЬЕ № 001</span><h3>Крипты Терры</h3><span class="tag">Крис Райт · Трилогия</span><p>Расследования Эразма Кроула и Люче Спинозы на Святой Терре. Три книги, персонажи и материалы дела.</p><span class="more">Открыть досье ↗</span>
+</a>
+<div class="empty">Следующие книжные проекты пока готовятся к публикации.</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Независимый фанатский проект. Все права на вселенную Warhammer 40,000, её персонажей, названия и оригинальные материалы принадлежат Games Workshop.</div></footer>
+</body></html>
